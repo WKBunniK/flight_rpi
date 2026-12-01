@@ -1,0 +1,18 @@
+%YAML:1.0
+---
+# views: 54
+# rms_px: 0.709462
+model_type: PINHOLE
+camera_name: flight_camera
+image_width: 640
+image_height: 480
+distortion_parameters:
+  k1: 0.09962927571364447
+  k2: -0.12413313085466107
+  p1: 0.0023408012969490244
+  p2: -0.011277323073983454
+projection_parameters:
+  fx: 571.5952451153207
+  fy: 575.6354609346872
+  cx: 303.86515884864696
+  cy: 255.21495975079722

@@ -4,3 +4,9 @@
 [submodule "ros2_ws/src/usb_cam"]
 	path = ros2_ws/src/usb_cam
 	url = https://github.com/ros-drivers/usb_cam.git
+[submodule "ros2_ws/src/camera_ros"]
+	path = ros2_ws/src/camera_ros
+	url = https://github.com/christianrauch/camera_ros.git
+[submodule "ros2_ws/src/libcamera_rpi"]
+	path = ros2_ws/src/libcamera_rpi
+	url = https://github.com/raspberrypi/libcamera.git

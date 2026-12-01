@@ -1,4 +1,3 @@
-# syntax=docker/dockerfile:1
 ARG ROS_BASE_IMAGE=ros:jazzy-ros-base-noble
 FROM ${ROS_BASE_IMAGE}
 

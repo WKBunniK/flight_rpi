@@ -52,6 +52,7 @@ python3-vcstool
 python3-venv
 python3-yaml
 ripgrep
+ros-jazzy-camera-ros
 ros-jazzy-compressed-depth-image-transport
 ros-jazzy-compressed-image-transport
 ros-jazzy-cv-bridge

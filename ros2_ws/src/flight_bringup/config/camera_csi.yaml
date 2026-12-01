@@ -1,0 +1,15 @@
+/csi_cam:
+  ros__parameters:
+    camera: "platform/axi/1000120000.pcie/1f00088000.i2c/i2c-10/10-0036 ov5647"
+    role: "video"
+    format: "RGB888"
+    width: 640
+    height: 480
+    # Full-field sensor mode; the ISP scales its output to 640x480.
+    sensor_mode: "1296:972"
+    orientation: 0
+    FrameDurationLimits: [33333, 33333]
+    frame_id: "csi_camera_optical_frame"
+    use_node_time: false
+    # CameraInfo uses a different YAML format from the VINS calibration.
+    camera_info_url: ""

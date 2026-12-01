@@ -19,6 +19,7 @@
   <exec_depend>mavros_extras</exec_depend>
   <exec_depend>launch_xml</exec_depend>
   <exec_depend>usb_cam</exec_depend>
+  <exec_depend>camera_ros</exec_depend>
   <exec_depend>image_proc</exec_depend>
   
   <export>

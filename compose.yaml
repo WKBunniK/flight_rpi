@@ -20,7 +20,6 @@ services:
         BUILD_JOBS: ${BUILD_JOBS:-2}
     container_name: flight_rpi_dev
     init: true
-    restart: unless-stopped
     network_mode: host
     shm_size: "512m"
     working_dir: /workspaces/flight_rpi
@@ -65,7 +64,6 @@ services:
       - dev
     container_name: flight_rpi_foxglove
     init: true
-    restart: unless-stopped
     network_mode: host
     environment: *ros-environment
     volumes:
